@@ -4,6 +4,8 @@ EVCycle is a Python package for generating one-second electric-vehicle speed, el
 
 The source snapshot is version 1.0.0 in `pyproject.toml`. It is an author-approved reconstruction of the documented interface and workflow. The earlier binary distribution was unavailable for source-level comparison, so this release does not claim byte-for-byte continuity with that binary or implementation of an unverified published algorithm. See `SOURCE_PROVENANCE.md`.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24555616.svg)](https://doi.org/10.5281/zenodo.24555616)
+
 ## Installation and offline example
 
 Requirements are Python 3.10 or later and the dependencies in `pyproject.toml`.
